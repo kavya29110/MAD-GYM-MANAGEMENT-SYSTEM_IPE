@@ -1,0 +1,35 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+/.idea/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Build outputs
+/build/
+/.gradle/
+
+# iOS
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/Flutter.podspec
+Pods/
+
+# Android
+/android/local.properties
+/android/.gradle/
+
+# VS Code
+/.vscode/
+
+# Xcode
+*.xcworkspace
+*.xcuserdata
+*.symlinks
+*.migrated
+
+# Misc
+.DS_Store
+*.log
+/.history/
